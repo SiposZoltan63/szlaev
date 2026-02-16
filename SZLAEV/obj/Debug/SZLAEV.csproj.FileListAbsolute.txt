@@ -1,0 +1,11 @@
+C:\Users\siposz\Gitwork\SZLAEV\SZLAEV\obj\Debug\SZLAEV.csproj.AssemblyReference.cache
+C:\Users\siposz\Gitwork\SZLAEV\SZLAEV\obj\Debug\SZLAEV.Form1.resources
+C:\Users\siposz\Gitwork\SZLAEV\SZLAEV\obj\Debug\SZLAEV.Properties.Resources.resources
+C:\Users\siposz\Gitwork\SZLAEV\SZLAEV\obj\Debug\SZLAEV.csproj.GenerateResource.cache
+C:\Users\siposz\Gitwork\SZLAEV\SZLAEV\obj\Debug\SZLAEV.csproj.CoreCompileInputs.cache
+C:\Users\siposz\Gitwork\SZLAEV\SZLAEV\bin\Debug\SZLAEV.exe.config
+C:\Users\siposz\Gitwork\SZLAEV\SZLAEV\bin\Debug\SZLAEV.exe
+C:\Users\siposz\Gitwork\SZLAEV\SZLAEV\bin\Debug\SZLAEV.pdb
+C:\Users\siposz\Gitwork\SZLAEV\SZLAEV\obj\Debug\SZLAEV.exe
+C:\Users\siposz\Gitwork\SZLAEV\SZLAEV\obj\Debug\SZLAEV.pdb
+C:\Users\siposz\Gitwork\SZLAEV\SZLAEV\obj\Debug\SZLAEV.exe.config
